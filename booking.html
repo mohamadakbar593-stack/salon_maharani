@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Booking – Maharani Beauty Salon</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Marcellus&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="booking">
+<header class="atas"><a class="logo" href="index.html">Maharani Beauty Salon</a><nav aria-label="Menu utama"><a href="index.html">Beranda</a><a href="layanan.html">Layanan</a><a href="booking.html" aria-current="page">Booking</a><a href="riwayat.html">Data Booking</a></nav></header>
+<main class="blok"><h1>Booking perawatan</h1>
+<div id="sukses" class="sukses" role="status" hidden></div>
+<form id="form-booking" novalidate>
+<fieldset><legend>Data pelanggan</legend>
+<label for="nama">Nama lengkap</label><input id="nama" name="nama" autocomplete="name"><p class="err" data-for="nama"></p>
+<label for="telepon">Nomor WhatsApp</label><input id="telepon" name="telepon" inputmode="tel" autocomplete="tel" placeholder="08123456789"><p class="err" data-for="telepon"></p>
+<label for="email">Email (opsional)</label><input id="email" name="email" type="email" autocomplete="email"><p class="err" data-for="email"></p></fieldset>
+<fieldset><legend>Pilih layanan</legend><div id="pilih-layanan" class="opsi-grid"></div><p class="err" data-for="layanan"></p></fieldset>
+<fieldset><legend>Jadwal</legend>
+<label for="tanggal">Tanggal</label><input id="tanggal" name="tanggal" type="date"><p class="err" data-for="tanggal"></p>
+<label for="stylist">Stylist</label><select id="stylist" name="stylist"></select><p class="err" data-for="stylist"></p>
+<span class="lbl">Jam kunjungan</span><p class="info">Jam yang bentrok dengan jadwal stylist, sudah lewat, atau membuat perawatan selesai setelah jam tutup tidak dapat dipilih.</p><div id="slot" class="slot" aria-live="polite"></div><p class="err" data-for="jam"></p>
+<label for="catatan">Catatan (opsional)</label><textarea id="catatan" name="catatan" rows="2"></textarea></fieldset>
+<div class="ringkas"><span>Estimasi durasi: <b id="durasi"></b></span><span>Total biaya: <b id="total"></b></span></div>
+<button class="btn" type="submit">Kirim booking</button></form></main>
+<footer class="kaki"><p>Maharani Beauty Salon · Buka Senin–Sabtu, 09.00–18.00 · Tugas UAS Pemrograman Web 1</p></footer><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
