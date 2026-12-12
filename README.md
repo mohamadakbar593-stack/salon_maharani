@@ -4,7 +4,7 @@ Tugas UAS Pemrograman Web 1 (Paket D) — Universitas Pamulang
 Nama: Mohamad Akhbar Al Auzie · No. absen: 13
 
 - Link website: https://mohamadakbar593-stack.github.io/salon_maharani/
-- Video demo: _(isi link YouTube)_
+- Video demo: https://youtu.be/laXNRvIr-xQ
 
 ## Teknologi
 HTML, CSS, JavaScript, jQuery 3.7.1, LocalStorage (tanpa backend).
